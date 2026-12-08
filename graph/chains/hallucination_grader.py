@@ -21,7 +21,7 @@ Give a binary score 'yes' or 'no'. 'Yes' means that the answer is grounded in / 
 hallucination_prompt = ChatPromptTemplate.from_messages(
     [
         ("system", system_prompt),
-        ("human", "Set of facts: \n\n {documents} \n\n LLM generations: {generations}")
+        ("human", "Set of facts: \n\n {documents} \n\n LLM generation: {generation}")
     ]
 )
 
